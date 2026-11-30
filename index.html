@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Isaias Correia Silva — Professor de Artes · Pintor · Fotógrafo</title>
+<meta name="description" content="Portfólio de Isaias Correia Silva, professor de artes, pintor e fotógrafo na Praia, Cabo Verde.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%96%8C%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Karla:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="bar">
+  <a href="#topo" class="bar-name">Isaias Silva</a>
+  <nav>
+    <a href="#sobre" data-i18n="nav_about">Sobre</a>
+    <a href="#arte" data-i18n="nav_art">Obras</a>
+    <a href="#percurso" data-i18n="nav_path">Percurso</a>
+    <a href="#contacto" data-i18n="nav_contact">Contacto</a>
+  </nav>
+  <button id="lang" type="button" aria-label="Mudar idioma / Change language">EN</button>
+</header>
+
+<main id="topo">
+  <section class="hero">
+    <canvas id="paint" aria-label="Tela interativa: arraste para pintar" data-i18n-aria="canvas_aria"></canvas>
+    <div class="hero-text">
+      <h1>Isaias<br>Correia<br>Silva</h1>
+      <p class="role" data-i18n="role">Professor de artes, pintor e fotógrafo na Praia, Cabo Verde.</p>
+      <p class="hint" data-i18n="hint">A tela é tua: passa o rato ou o dedo para pintar.</p>
+    </div>
+    <div class="tools" role="group" aria-label="Cores">
+      <button class="swatch" data-c="#2a3fa8" style="--c:#2a3fa8" aria-label="Azul oceano"></button>
+      <button class="swatch" data-c="#f2b61e" style="--c:#f2b61e" aria-label="Amarelo sol"></button>
+      <button class="swatch" data-c="#0f8b78" style="--c:#0f8b78" aria-label="Verde"></button>
+      <button class="swatch" data-c="#d6405a" style="--c:#d6405a" aria-label="Rosa carmim"></button>
+      <button class="swatch" data-c="#4a2c1d" style="--c:#4a2c1d" aria-label="Café"></button>
+      <button class="swatch" data-c="rainbow" style="--c:conic-gradient(#2a3fa8,#f2b61e,#0f8b78,#d6405a,#2a3fa8)" aria-label="Todas as cores"></button>
+      <button id="clear" type="button" data-i18n="clear">Limpar</button>
+    </div>
+  </section>
+
+  <section id="sobre" class="block about">
+    <h2 data-i18n="h_about">Sobre</h2>
+    <div class="cols">
+      <p data-i18n="about1">Sou professor de Design, TIC e Oficina de Artes no Ministério da Educação, na Praia. Licenciei-me em Ensino Básico com especialidade em Educação Artística pela Universidade de Cabo Verde.</p>
+      <p data-i18n="about2">Fora da sala de aula pinto murais, acrílico e óleo, desenho (realista, abstrato, caricatura, mangá), escrevo poesia e fotografo.</p>
+    </div>
+  </section>
+
+  <section id="arte" class="block">
+    <h2 data-i18n="h_art">Obras</h2>
+    <p class="note" data-i18n="art_note">Fotografia e arte. Clica numa imagem para a ver maior.</p>
+    <div id="gallery" class="gallery"></div>
+    <ul class="mediums">
+      <li style="--c:#2a3fa8" data-i18n="m1">Pintura: mural, acrílico, óleo</li>
+      <li style="--c:#d6405a" data-i18n="m2">Desenho: realista, abstrato, caricatura, mangá</li>
+      <li style="--c:#f2b61e" data-i18n="m3">Poesia</li>
+      <li style="--c:#0f8b78" data-i18n="m4">Fotografia</li>
+    </ul>
+  </section>
+
+  <section id="percurso" class="block path">
+    <h2 data-i18n="h_work">Experiência</h2>
+    <ol class="timeline">
+      <li style="--c:#d6405a"><time>09/2022 – <span data-i18n="now">atual</span></time><h3 data-i18n="w1">Professor de Design, TIC e Oficina de Artes</h3><p>Ministério de Educação · Praia</p></li>
+      <li style="--c:#f2b61e"><time>05/2024 – <span data-i18n="now">atual</span></time><h3 data-i18n="w2">Fotógrafo</h3><p>Pousada Ecoparaiso · São Domingos</p></li>
+      <li style="--c:#0f8b78"><time>04/2023 – <span data-i18n="now">atual</span></time><h3 data-i18n="w3">Gestor residencial</h3><p>Alfredo Spencer Tur · Praia</p></li>
+      <li style="--c:#2a3fa8"><time>10/2019 – 07/2022</time><h3 data-i18n="w4">Professor do 1º e 2º ciclo do Ensino Básico</h3><p>Ministério de Educação · Mosteiros</p></li>
+      <li style="--c:#4a2c1d"><time>2014 – 2019</time><h3 data-i18n="w5">Técnico de fibra de vidro</h3><p data-i18n="w5b">Setor privado · Praia</p></li>
+    </ol>
+
+    <h2 data-i18n="h_edu">Formação</h2>
+    <ol class="timeline">
+      <li style="--c:#2a3fa8"><time>2014 – 2018</time><h3 data-i18n="e1">Licenciatura em Ensino Básico, Educação Artística</h3><p>Universidade de Cabo Verde, FAED</p></li>
+      <li style="--c:#d6405a"><time>09/2023</time><h3 data-i18n="e2">Facilitador de Competências Empreendedoras (CODE)</h3><p>Ministério da Educação</p></li>
+      <li style="--c:#f2b61e"><time>04/2022</time><h3 data-i18n="e3">Pontos Focais da Educação Contra Dopagem</h3><p>ONAD-CV</p></li>
+      <li style="--c:#0f8b78"><time>2017 · 2019</time><h3 data-i18n="e4">Capacitação no Ensino da Música, Método Kodály</h3><p>Ministério de Educação</p></li>
+    </ol>
+  </section>
+
+  <section class="block recog">
+    <h2 data-i18n="h_rec">Distinções e projetos</h2>
+    <ul class="cards">
+      <li><strong data-i18n="r1">2.º lugar, Concurso de Pintura com Café do Fogo</strong><span>Câmara Municipal dos Mosteiros · 04/2022</span></li>
+      <li><strong data-i18n="r2">Mentoria do concurso Pintura Café sobre Papel</strong><span>Mosteiros · 05–06/2022</span></li>
+      <li><strong data-i18n="r3">Workshop Les Carnets de Voyage</strong><span>Paris · 08/2024</span></li>
+      <li><strong data-i18n="r4">II Workshop de Arte Urbana, projeto XALABAS</strong><span>Achada Grande Trás · 04–05/2018</span></li>
+      <li><strong data-i18n="r5">Mural artístico</strong><span>Mosteiros · 01/2021</span></li>
+    </ul>
+  </section>
+
+  <section class="block skills">
+    <h2 data-i18n="h_lang">Línguas</h2>
+    <ul class="langs">
+      <li><span data-i18n="l0">Crioulo cabo-verdiano</span><i style="--w:100%;--c:#4a2c1d"></i><b data-i18n="l0l">materna</b></li>
+      <li><span data-i18n="l1">Português</span><i style="--w:100%;--c:#2a3fa8"></i><b>C2</b></li>
+      <li><span data-i18n="l2">Francês</span><i style="--w:66%;--c:#d6405a"></i><b>B2</b></li>
+      <li><span data-i18n="l3">Inglês</span><i style="--w:33%;--c:#f2b61e"></i><b>A2</b></li>
+    </ul>
+    <h2 data-i18n="h_dig">Ferramentas</h2>
+    <ul class="chips">
+      <li>Photoshop</li><li>Illustrator</li><li>InDesign</li><li>CorelDRAW</li><li>Word</li><li>PowerPoint</li><li>Excel</li><li>Google Drive</li>
+    </ul>
+  </section>
+
+  <section id="contacto" class="block contact">
+    <h2 data-i18n="h_contact">Contacto</h2>
+    <p data-i18n="contact_p">Para encomendas, murais, workshops ou conversas sobre ensino das artes.</p>
+    <p class="links">
+      <a href="mailto:isaiasilva1@gmail.com">isaiasilva1@gmail.com</a>
+      <a href="https://wa.me/2389945406" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="https://www.facebook.com/isaiassilvaart" target="_blank" rel="noopener">Facebook</a>
+    </p>
+  </section>
+</main>
+
+<footer>© <span id="year"></span> Isaias Correia Silva · Praia, Cabo Verde</footer>
+
+<div id="lightbox" hidden><button type="button" id="close" aria-label="Fechar">×</button><img alt=""><p></p></div>
+
+<script src="script.js"></script>
+</body>
+</html>
